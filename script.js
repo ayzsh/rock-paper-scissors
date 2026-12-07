@@ -7,6 +7,15 @@ function randIntEx(min = 0, max = 1) {
 }
 
 function getClankerChoice() {
-  let clankerChoice = randIntEx(0, choices.length);
-  return choices[clankerChoice];
+  const clankerChoice = randIntEx(0, choices.length);
+  return clankerChoice;
 }
+
+function getHumanChoice() {
+  const humanChoice = prompt("What do you want to play? ").toLowerCase();
+  return choices.indexOf(humanChoice);
+}
+
+
+
+
