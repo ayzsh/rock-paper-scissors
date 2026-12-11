@@ -58,5 +58,5 @@ playGame();
 
 const [winner, loser] = decideWinnerAndLoser(humanScore, clankerScore);
 alert(
-  `Your score: ${humanScore}.\nClanker's score: ${clankerScore}\n${winner !== loser ? `${winner} won.\n${loser} lose.` : `You had a tie.`}`,
+  `Your score: ${humanScore}.\nClanker's score: ${clankerScore}\n${winner !== loser ? `${winner} won.\n${loser} lost.` : `You had a tie.`}`,
 );
